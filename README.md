@@ -69,11 +69,17 @@ All time and pace values are recorded in `00m00s` format and later converted int
 ---
 
 ## 📚 Learning Outcomes
-
-- Working with time-based data in Pandas
-- Handling real-world, growing datasets
-- Performing exploratory time-series analysis
-
+- The total time taken to complete the run has been improving overtime.
+- Observing the pacing pattern, 2nd km is generally the slowest km in most of the runs and 4th km is the fastest.
+- Average time for 5kms: 26 mins 4 secs
+- Slowest time for 5kms: 28 mins 12 secs
+- Fastest time for 5kms: 24 mins 8 secs
+- Standard Deviation: 1m24s
+- The standard deviation suggests that my pacing and endurance are reasonably stable. There are no extreme fatigue spikes or random collapses.
+- There are few days where the pace of todays run was slower than yesterday's which indicates a lack of good pacing strategy which is further verified by the lineplot of standard deviation for each run which shows significant spikes and collapses.
+- Upon calculating the correlation coefficient of time taken with pace of each km, it was visible that 3rd km has the highest correlation with time which means i need to focus on improving pace during the 3rd km.
+-  Observing the split difference chart, most of the days the second half of the run is faster than first half, but there are also days where it is opposite, which also explains the lack of pacing strategy.
+- Upon observing the rolling average for average pace it indicates positive progress meaning the pace is improving and thus the time taken to complete the run also is improving.
 ---
 
 ## 📎 Notes
