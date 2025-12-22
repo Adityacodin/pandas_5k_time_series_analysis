@@ -23,7 +23,7 @@ Each run contains the following information:
 - Pace for each kilometer (Km 1 to Km 5)
 - Average pace
 
-All time and pace values are recorded in `MM:SS` format and later converted into numeric values (seconds) for analysis.
+All time and pace values are recorded in `00m00s` format and later converted into numeric values (seconds) for analysis.
 
 ---
 
